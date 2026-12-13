@@ -36,8 +36,8 @@ Loyihani kompyuteringizdan emas, bulutli serverda bepul 24/7 ishlatishning **2 x
    - **Build Command:** `pip install -r requirements.txt`
    - **Start Command:** `python bot.py`
 6. **"Environment Variables"** (Muhit o'zgaruvchilari) bo'limiga kiring va qo'shing:
-   - `BOT_TOKEN` = `8970096817:AAHSNn7uriH_mMCeWjgvvLoh1sYBV39SSAQ`
-   - `ADMINS` = `Sizning_Telegram_ID` (Telegramda `@userinfobot` ga yozib o'z ID raqamingizni oling, masalan: `123456789`)
+   - `BOT_TOKEN` = `8950523202:AAHuRqTkdLSxeQh_Nn6pT9wod5d0N05wIUM`
+   - `ADMINS` = `6173720182` (Telegramda `@userinfobot` ga yozib o'z ID raqamingizni oling, masalan: `123456789`)
 7. **"Create"** tugmasini bosing. Bo'ldi! Bot 24/7 rejimda noutbuksiz o'zi ishlayveradi.
 
 ---
@@ -47,8 +47,8 @@ Loyihani kompyuteringizdan emas, bulutli serverda bepul 24/7 ishlatishning **2 x
 1. Loyihani GitHub repozitoriyangizga yuklang.
 2. Repozitoriyangizning **Settings** ➡️ **Secrets and variables** ➡️ **Actions** bo'limiga kiring.
 3. **"New repository secret"** tugmasini bosib quyidagilarni qo'shing:
-   - `BOT_TOKEN` = `8970096817:AAHSNn7uriH_mMCeWjgvvLoh1sYBV39SSAQ`
-   - `ADMINS` = `Sizning_Telegram_ID`
+   - `BOT_TOKEN` = `8950523202:AAHuRqTkdLSxeQh_Nn6pT9wod5d0N05wIUM`
+   - `ADMINS` = `6173720182`
 4. Repozitoriyaning **Actions** bo'limiga o'tib, **"Telegram Kino Bot 24/7"** workflow-ni bosing va **"Run workflow"** ni ishga tushiring.
 
 ---
