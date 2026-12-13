@@ -40,8 +40,8 @@ jobs:
           ADMINS: "6173720182"
           REQUIRED_CHANNEL: ""
           CHANNEL_URL: ""
-          INSTAGRAM_URL: "https://instagram.com/asilbek_ravshanov04"
-          INSTAGRAM_NAME: "asilbek_ravshanov04"
+          INSTAGRAM_URL: ""
+          INSTAGRAM_NAME: ""          
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           CURRENT_RUN: ${{ github.run_id }}
