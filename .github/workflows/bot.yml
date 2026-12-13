@@ -36,8 +36,8 @@ jobs:
 
       - name: Botni uzluksiz ishga tushirish (24/7 Avtomatik estafeta)
         env:
-          BOT_TOKEN: "8970096817:AAGVfnFLB6JnI7hJkZNIjwqFjXLUg3AAu3k"
-          ADMINS: "7747943559,1044882545"
+          BOT_TOKEN: "8950523202:AAHuRqTkdLSxeQh_Nn6pT9wod5d0N05wIUM"
+          ADMINS: "6173720182"
           REQUIRED_CHANNEL: ""
           CHANNEL_URL: ""
           INSTAGRAM_URL: "https://instagram.com/asilbek_ravshanov04"
